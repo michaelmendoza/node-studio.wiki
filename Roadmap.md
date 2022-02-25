@@ -6,7 +6,7 @@
 3. Python Plugins/Nodes for image processing
 
 
-## Supported Plugins/Nodes:
+## Supported Plugins/Nodes
 
 > General
 > * Linear, Nonlinear maps
