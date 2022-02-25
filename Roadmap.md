@@ -1,4 +1,12 @@
-# Supported Plugins/Nodes:
+
+## Development Road Map
+
+1. React Frontend
+2. Python Fast Server for Computation Graph
+3. Python Plugins/Nodes for image processing
+
+
+## Supported Plugins/Nodes:
 
 > General
 > * Linear, Nonlinear maps
