@@ -23,6 +23,7 @@ Figma design docs [here](https://www.figma.com/file/D5pVSkC8vUVxhYQEUmcKeq/NodeS
 > * Coil Combination Algos
 > * Super Resolution (Pete's work)
 > * DESS 
+> * QDESS
 
 > Deep Learning
 > * Semi-Automated Segmentation
