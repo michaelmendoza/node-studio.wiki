@@ -20,6 +20,8 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * Save/Load projects
 * User Accounts (db)
 * Node Inspector with modifiable properties  
+* Template adding nodes (custom python node)
+* Template python backend (copy this type of thing)
 
 ## Planned Supported Plugins/Nodes
 
