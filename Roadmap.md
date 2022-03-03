@@ -7,8 +7,20 @@
 
 ## Design
 Figma design docs [here](https://www.figma.com/file/D5pVSkC8vUVxhYQEUmcKeq/NodeStudio)
+NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGChQt1Z0FTGz3HL3M5bqcRo/edit)
 
-## Planned  Supported Plugins/Nodes
+## Planned/Completed Front Features
+* Create Compute Graph
+* Create Nodes from a List of Availables
+* Create Links between Nodes
+* Debug console (Terminal, Debug, Log)
+* API - Generate the displayed list of available nodes
+* Read raw data
+* Load UI file 
+* Save/Load projects
+* User Accounts (db)
+
+## Planned Supported Plugins/Nodes
 
 > General
 > * Linear, Nonlinear maps
