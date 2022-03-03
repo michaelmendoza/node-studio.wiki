@@ -51,5 +51,5 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 > Deep Learning
 > * Semi-Automated Segmentation
 
-Simulations
+> Simulations
 > * SSFP Simulations
