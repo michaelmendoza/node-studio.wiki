@@ -28,7 +28,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * Example of projects/graph 
 * A way to tell type of data (number, vs 2D, vs 3D data)
 * Node detail (hovering over a 'i')
-* Cleanup / Auto-aline / prettify 
+* Cleanup / Auto-align / prettify 
 
 ## Planned Supported Plugins/Nodes
 
