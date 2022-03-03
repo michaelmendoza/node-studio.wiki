@@ -6,7 +6,7 @@
 3. Python Plugins/Nodes for image processing
 
 
-## Supported Plugins/Nodes
+## Planned  Supported Plugins/Nodes
 
 > General
 > * Linear, Nonlinear maps
@@ -14,8 +14,15 @@
 > * Image Mask - Shape, Threshold Masks
 
 > MRI
-> * Parallel Imaging i.e. SENSE, GRAPPA
+> * Parallel Imaging - SENSE
+> * Parallel Imaging - GRAPPA
 > * Non-Cartesian Reconstruction
+> * Compressed Sensing 
+> * Coil Combination Algos
+> * Super Resolution (Pete's work)
 
 > Deep Learning
 > * Semi-Automated Segmentation
+
+Simulations
+> * SSFP Simulations
