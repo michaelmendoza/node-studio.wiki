@@ -5,6 +5,8 @@
 2. Python Fast Server for Computation Graph
 3. Python Plugins/Nodes for image processing
 
+## Design
+Figma design docs [here](https://www.figma.com/file/D5pVSkC8vUVxhYQEUmcKeq/NodeStudio)
 
 ## Planned  Supported Plugins/Nodes
 
@@ -20,6 +22,7 @@
 > * Compressed Sensing 
 > * Coil Combination Algos
 > * Super Resolution (Pete's work)
+> * DESS 
 
 > Deep Learning
 > * Semi-Automated Segmentation
