@@ -22,6 +22,8 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * Node Inspector with modifiable properties  
 * Template adding nodes (custom python node)
 * Template python backend (copy this type of thing)
+* Add error checking into Console (Improve that)
+* Messaging system for telling user graph setup in wrong or incomplete
 
 ## Planned Supported Plugins/Nodes
 
