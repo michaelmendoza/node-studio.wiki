@@ -26,6 +26,8 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * Add error checking into Console (Improve that)
 * Messaging system for telling user graph setup in wrong or incomplete
 * Example of projects/graph 
+* A way to tell type of data (number, vs 2D, vs 3D data)
+* Node detail (hovering over a 'i')
 
 ## Planned Supported Plugins/Nodes
 
