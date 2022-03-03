@@ -19,6 +19,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * Load UI file 
 * Save/Load projects
 * User Accounts (db)
+* Node Inspector with modifiable properties  
 
 ## Planned Supported Plugins/Nodes
 
