@@ -11,25 +11,25 @@ Figma design docs [here](https://www.figma.com/file/D5pVSkC8vUVxhYQEUmcKeq/NodeS
 NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGChQt1Z0FTGz3HL3M5bqcRo/edit?usp=sharing)
 
 ## Planned/Completed Features
-* Create Compute Graph
-* Create Nodes from a List of Availables
-* Create Links between Nodes
-* Debug console (Terminal, Debug, Log)
-* API - Generate the displayed list of available nodes
-* Read raw data
-* Load UI file 
-* Save/Load projects
-* User Accounts (db)
-* Node Inspector with modifiable properties  
-* Template adding nodes (custom python node)
-* Template python backend (copy this type of thing)
-* Add error checking into Console (Improve that)
-* Messaging system for telling user graph setup in wrong or incomplete
-* Example of projects/graph 
-* A way to tell type of data (number, vs 2D, vs 3D data)
-* Node detail (hovering over a 'i')
-* Cleanup / Auto-align / prettify 
-* Integration of BART, Gadgetron, etc. (Third Party Software Packages of Nodes)
+* [x] Create Compute Graph
+* [x] Create Nodes from a List of Availables
+* [ ] Create Links between Nodes
+* [x] Debug console (Terminal, Debug, Log)
+* [x] API - Generate the displayed list of available nodes
+* [ ] Read raw data
+* [ ] Load UI file 
+* [ ] Save/Load projects
+* [ ] User Accounts (db)
+* [x] Node Inspector with modifiable properties  
+* [ ] Template adding nodes (custom python node)
+* [ ] Template python backend (copy this type of thing)
+* [x] Add error checking into Console (Improve that)
+* [ ] Messaging system for telling user graph setup in wrong or incomplete
+* [ ] Example of projects/graph 
+* [ ] A way to tell type of data (number, vs 2D, vs 3D data)
+* [ ] Node detail (hovering over a 'i')
+* [ ] Cleanup / Auto-align / prettify 
+* [ ] Integration of BART, Gadgetron, etc. (Third Party Software Packages of Nodes)
 
 ## Planned Supported Plugins/Nodes
 
