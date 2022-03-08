@@ -13,7 +13,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 ## Planned/Completed Features
 * [x] Create Compute Graph
 * [x] Create Nodes from a List of Availables
-* [ ] Create Links between Nodes
+* [X] Create Links between Nodes
 * [x] Debug console (Terminal, Debug, Log)
 * [x] API - Generate the displayed list of available nodes
 * [ ] Read raw data
