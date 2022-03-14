@@ -16,7 +16,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [X] Create Links between Nodes
 * [x] Debug console (Terminal, Debug, Log)
 * [x] API - Generate the displayed list of available nodes
-* [ ] Read raw data
+* [x] Read raw data
 * [ ] Load UI file 
 * [ ] Save/Load projects
 * [ ] User Accounts (db)
