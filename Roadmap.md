@@ -12,9 +12,12 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 
 ## Planned Features for IWOAI conference
 - Michael 
+* [ ] File Structure - * [ ] Add support for metadata 
 * [ ] File Stucture - Update datatype to use DOSMA medical volume
 * [ ] File Structure - Flexiblity with multi dimensional data (GroupBy)
 * [ ] Make node support multi outputs
+* [ ] Image to show up on the node
+* [ ] Check between nodes for dimensional (give message if wrong)
 
 - Zimu
 * [ ] Dosma integration
@@ -22,18 +25,13 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [ ] For algo, raise exceptions for invalid inputs/args
 * [ ] Unsampling Node Fix 
 
-- Yongqi
-
-- Yifei
+- Yongqi & Yifei
 
 * [ ] FileLoader 
-* [ ] Add support for metadata 
 * [ ] 3D Viewer - Adjust size for of the voxel 
 * [ ] 3D Viewer - Contrast adjust adjustment
 * [ ] 3D Viewer - Zoom In/Out 
 * [ ] 3D Viewer - Overlay functionality 
-* [ ] Image to show up on the node
-* [ ] Check between nodes for dimensional (give message if wrong)
 
 ## Planned/Completed Features
 * [x] Create Compute Graph
