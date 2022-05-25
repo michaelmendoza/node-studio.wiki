@@ -47,7 +47,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [ ] Template adding nodes (custom python node)
 * [ ] Template python backend (copy this type of thing)
 * [x] Add error checking into Console (Improve that)
-* [ ] Messaging system for telling user graph setup in wrong or incomplete
+* [x] Messaging system for telling user graph setup in wrong or incomplete
 * [x] Example of projects/graph 
 * [ ] A way to tell type of data (number, vs 2D, vs 3D data)
 * [ ] Node detail (hovering over a 'i')
