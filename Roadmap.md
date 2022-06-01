@@ -15,6 +15,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [ ] File Structure - * [ ] Add support for metadata 
 * [ ] File Stucture - Update datatype to use DOSMA medical volume
 * [ ] File Structure - Flexiblity with multi dimensional data (GroupBy)
+* [ ] Create table/line graph from data 
 * [ ] Make node support multi outputs
 * [ ] Image to show up on the node
 * [ ] Check between nodes for dimensional (give message if wrong)
