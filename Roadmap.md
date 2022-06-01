@@ -22,6 +22,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [ ] Default value for text
 * [ ] Message for links not set at run session 
 * [ ] Display meta data for dicom/raw files
+* [ ] Create a skeleton component to grab data
 
 - Zimu
 * [ ] Dosma integration
