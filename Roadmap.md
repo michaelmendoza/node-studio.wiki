@@ -12,18 +12,30 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 
 ## Planned Features for IWOAI conference
 - Michael 
-* [ ] File Structure - * [ ] Add support for metadata 
-* [ ] File Stucture - Update datatype to use DOSMA medical volume
-* [ ] File Structure - Flexiblity with multi dimensional data (GroupBy)
-* [ ] Create table/line graph from data 
+* [x] File Structure - * [ ] Add support for metadata 
+* [x] File Stucture - Update datatype to use DOSMA medical volume
+* [x] File Structure - Flexiblity with multi dimensional data (GroupBy)
+* [x] Create line graph from data 
+* [ ] Create table graph from data 
+* [ ] Graph data by Scatterplot
 * [ ] Make node support multi outputs
-* [ ] Image to show up on the node
+* [x] Image to show up on the node
 * [ ] Check between nodes for dimensional (give message if wrong)
 * [ ] Default value for text
 * [ ] Message for links not set at run session 
 * [ ] Display meta data for dicom/raw files
-* [ ] Create a skeleton component to grab data
-* [ ] Ability to add notes
+* [x] Create a skeleton component to grab data -> Create new API for data
+* [ ] Ability to add notes / text
+* [x] Line plot - Node
+* [ ] Preview window for nodes - Minimap
+* [ ] Tutorial - Walkthougth
+* [ ] Help Section
+* [ ] Export -> csv, dicom, rawdata, medical image, .np
+* [x] Remove old display/file nodes
+* [x] Check for complex data
+* [x] Auto-download example data
+* [ ] BugFix: Fix histogram data for raw data i.e. scientific notation
+* [ ] SSFP phantom simulations
 
 - Zimu
 * [ ] Dosma integration
@@ -59,6 +71,8 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [ ] Node detail (hovering over a 'i')
 * [ ] Cleanup / Auto-align / prettify 
 * [ ] Integration of BART, Gadgetron, etc. (Third Party Software Packages of Nodes)
+* [ ] Undo
+* [ ] NodeStudio Hub
 
 ## Planned Supported Plugins/Nodes
 
