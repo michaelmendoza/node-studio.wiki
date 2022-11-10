@@ -10,7 +10,7 @@
 
 * DLTK: https://github.com/DLTK/DLTK
 
-* DeepMedic: 
+* DeepMedic: https://github.com/deepmedic/deepmedic
 
 * https://github.com/brudfors/UniRes
 
