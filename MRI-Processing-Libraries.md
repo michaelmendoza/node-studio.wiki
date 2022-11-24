@@ -1,8 +1,29 @@
 
+# Third-Party MRI Processing Libraries
+
+## Projects by Topic:
+
+Super Resolution:
+
+- UniRes: https://github.com/brudfors/UniRes
+- DLTK: https://github.com/DLTK/DLTK/tree/master/examples/applications/IXI_HH_superresolution
 
 
+Accererated MR:
+
+- MONAI: https://github.com/Project-MONAI/tutorials/tree/main/reconstruction/MRI_reconstruction/unet_demo
+- MONAI: https://github.com/Project-MONAI/tutorials/tree/main/reconstruction/MRI_reconstruction/varnet_demo
+- DIRECT: Deep Image REConstruction Toolkit: https://github.com/NKI-AI/direct
+
+Knee Segmentation: 
+
+- Knee menisci segmentation: https://github.com/AlexanderTack/Menisci-Segmentation
+- DOSMA: https://github.com/ad12/DOSMA
 
 
+---
+
+## General List of Projets:
 
 * NiftyNet: https://github.com/NifTK/NiftyNet
 
