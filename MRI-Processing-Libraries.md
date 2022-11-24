@@ -7,7 +7,7 @@ Super Resolution:
 
 - UniRes: https://github.com/brudfors/UniRes
 - DLTK: https://github.com/DLTK/DLTK/tree/master/examples/applications/IXI_HH_superresolution
-
+- ClinicalSuperRes: https://github.com/bryanlimy/clinical-super-mri
 
 Accererated MR:
 
@@ -42,3 +42,5 @@ Knee Segmentation:
 * https://github.com/AlexanderTack/Menisci-Segmentation (https://opus4.kobv.de/opus4-zib/frontdoor/index/index/docId/6748)
 
 * https://github.com/kondratevakate/mri-deep-learning-tools
+
+* https://github.com/bryanlimy/clinical-super-mri
