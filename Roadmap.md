@@ -18,7 +18,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [x] Create line graph from data 
 * [ ] Create table graph from data 
 * [ ] Graph data by Scatterplot
-* [ ] Make node support multi outputs
+* [x] Make node support multi outputs
 * [x] Image to show up on the node
 * [ ] Check between nodes for dimensional (give message if wrong)
 * [ ] Default value for text
@@ -36,6 +36,7 @@ NodeTypes doc [here](https://docs.google.com/document/d/1SEqZLHW0yXofd9gq2IQnGCh
 * [x] Auto-download example data
 * [ ] BugFix: Fix histogram data for raw data i.e. scientific notation
 * [ ] SSFP phantom simulations
+* [ ] Can set file name on loading data
 
 - Zimu
 * [ ] Dosma integration
