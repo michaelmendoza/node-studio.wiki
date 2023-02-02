@@ -1,0 +1,6 @@
+## Design Research:
+Graph/Node UI Examples
+* https://github.com/wbkd/react-flow
+* https://github.com/schlerp/flowpy
+* https://github.com/yahoo/graphkit
+* https://github.com/projectstorm/react-diagrams
