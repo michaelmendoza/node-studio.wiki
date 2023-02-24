@@ -8,6 +8,7 @@ Graph/Node UI Examples
 * https://ffmpeg.guide/
 * https://www.alma.sh/
 * https://twitter.com/usealma
+* https://github.com/emilwidlund/nodl
 
 ## Visual Programming Lists
 * https://github.com/ivanreese/visual-programming-codex
