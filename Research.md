@@ -9,6 +9,7 @@ Graph/Node UI Examples
 * https://www.alma.sh/
 * https://twitter.com/usealma
 * https://github.com/emilwidlund/nodl
+* https://hazelengine.com/ (Sounds graphs)
 
 ## Visual Programming Lists
 * https://github.com/ivanreese/visual-programming-codex
